@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ivebeenmap/travel-map",
+  "title": "I've Been Map",
+  "description": "Create shareable 2D/3D travel maps, compute Earth's land area %, track regional progress, and search 250 territories & 12,999 cities.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ivebeenmap.com/mcp-server/",
+  "repository": {
+    "url": "https://github.com/guaguaguaxia/ivebeenmap-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ivebeenmap.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ivebeenmap.com/mcp"
+    }
+  ]
+}
